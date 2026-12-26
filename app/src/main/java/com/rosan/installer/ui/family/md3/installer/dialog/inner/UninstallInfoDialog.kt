@@ -4,6 +4,8 @@ package com.rosan.installer.ui.family.md3.installer.dialog.inner
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateContentSize
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.slideInHorizontally
@@ -89,7 +91,12 @@ fun uninstallInfoDialog(
         },
         title = DialogInnerParams(DialogParamsType.InstallerUninstallInfo.id) {
             Row(
-                modifier = Modifier.animateContentSize(),
+                modifier = Modifier.animateContentSize(
+                    animationSpec = spring(
+                        dampingRatio = Spring.DampingRatioNoBouncy,
+                        stiffness = Spring.StiffnessMediumLow,
+                    ),
+                ),
                 horizontalArrangement = Arrangement.Center,
                 verticalAlignment = Alignment.CenterVertically,
             ) {

@@ -121,7 +121,7 @@ jobs:
       - name: Find and Rename Preview APKs
         id: rename_apks
         run: |
-          PROJECT_NAME="InstallerX-Revived"
+          PROJECT_NAME="Sidelo-Installer"
           # Pure version tag e.g., 26.03.1a2b3c4
           VERSION_TAG="${{ steps.vars.outputs.YY_MM }}.${{ steps.vars.outputs.SHORT_SHA }}"
 
@@ -198,7 +198,7 @@ jobs:
       - name: Create Latest Preview Release
         uses: softprops/action-gh-release@v3
         with:
-          name: "InstallerX Revived Preview (${{ steps.vars.outputs.SHORT_SHA }})"
+          name: "Sidelo Installer Preview (${{ steps.vars.outputs.SHORT_SHA }})"
           tag_name: "${{ steps.rename_apks.outputs.version_tag }}"
           target_commitish: ${{ github.sha }}
           body: |

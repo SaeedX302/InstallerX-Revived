@@ -2,8 +2,9 @@
 // Copyright (C) 2025-2026 InstallerX Revived contributors
 package com.rosan.installer.ui.family.miuix.installer.sheetcontent
 
+import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
-import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.spring
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -77,7 +78,10 @@ fun InstallingContent(
         // Animate the progress value just like in InstallPreparingContent
         val animatedProgress by animateFloatAsState(
             targetValue = stage.progress,
-            animationSpec = tween(durationMillis = 300),
+            animationSpec = spring(
+                dampingRatio = Spring.DampingRatioNoBouncy,
+                stiffness = Spring.StiffnessMediumLow,
+            ),
             label = "ProgressAnimation",
         )
 

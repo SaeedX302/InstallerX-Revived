@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full Sidelo mark: black rounded square with diagonal negative-space slashes. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FF111111"
+        android:pathData="M26,8 H82 A18,18 0 0 1 100,26 V82 A18,18 0 0 1 82,100 H26 A18,18 0 0 1 8,82 V26 A18,18 0 0 1 26,8 Z" />
+    <group>
+        <clip-path android:pathData="M26,8 H82 A18,18 0 0 1 100,26 V82 A18,18 0 0 1 82,100 H26 A18,18 0 0 1 8,82 V26 A18,18 0 0 1 26,8 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M38.67,8 L38.67,38.67 L69.33,38.67 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M69.33,8 L69.33,38.67 L100,38.67 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M8,38.67 L8,69.33 L38.67,69.33 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M38.67,38.67 L69.33,38.67 L69.33,69.33 L38.67,69.33 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M100,38.67 L69.33,69.33 L100,69.33 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M8,69.33 L38.67,69.33 L38.67,100 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M38.67,69.33 L69.33,69.33 L69.33,100 Z" />
+    </group>
+</vector>

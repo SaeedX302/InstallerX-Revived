@@ -1,6 +1,6 @@
 # Reusable Compose components
 
-InstallerX keeps application screens, navigation, theme switching, and ViewModels in `app`. Other projects can use the libraries separately.
+Sidelo keeps application screens, navigation, theme switching, and ViewModels in `app`. Other projects can use the libraries separately.
 
 | Artifact | Components |
 | --- | --- |

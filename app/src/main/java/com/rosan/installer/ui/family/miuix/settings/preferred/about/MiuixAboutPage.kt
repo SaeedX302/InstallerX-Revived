@@ -468,6 +468,12 @@ private fun AboutContentBody(
                         modifier = Modifier.size(80.dp),
                         contentDescription = stringResource(id = R.string.app_name),
                     )
+                } else {
+                    Image(
+                        painter = painterResource(id = R.drawable.ic_sidelo_logo),
+                        modifier = Modifier.size(80.dp),
+                        contentDescription = stringResource(id = R.string.app_name),
+                    )
                 }
             }
 
@@ -512,6 +518,27 @@ private fun AboutContentBody(
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 Text(
+                    color = MiuixTheme.colorScheme.onSurfaceVariantSummary,
+                    text = stringResource(id = R.string.app_tagline),
+                    fontSize = 14.sp,
+                    textAlign = TextAlign.Center,
+                )
+                Text(
+                    modifier = Modifier.padding(top = 4.dp),
+                    color = MiuixTheme.colorScheme.onSurfaceVariantSummary,
+                    text = stringResource(id = R.string.app_brand),
+                    fontSize = 13.sp,
+                    textAlign = TextAlign.Center,
+                )
+                Text(
+                    modifier = Modifier.padding(top = 2.dp),
+                    color = MiuixTheme.colorScheme.onSurfaceVariantSummary,
+                    text = stringResource(id = R.string.app_attribution),
+                    fontSize = 12.sp,
+                    textAlign = TextAlign.Center,
+                )
+                Text(
+                    modifier = Modifier.padding(top = 6.dp),
                     color = MiuixTheme.colorScheme.onSurfaceVariantSummary,
                     text = versionInfoText,
                     fontSize = 14.sp,
@@ -600,7 +627,7 @@ private fun AboutContentBody(
                         MiuixNavigationItemWidget(
                             title = stringResource(R.string.get_source_code),
                             description = stringResource(R.string.get_source_code_detail),
-                            onClick = { uriHandler.openUri("https://github.com/wxxsfxyzm/InstallerX-Revived") },
+                            onClick = { uriHandler.openUri(AppConfig.SOURCE_REPO_URL) },
                         )
                         MiuixNavigationItemWidget(
                             title = stringResource(R.string.open_source_license),

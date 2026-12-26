@@ -4,7 +4,6 @@ package com.rosan.installer.ui.family.md3.widget.card
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.size
@@ -15,6 +14,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -66,8 +66,11 @@ fun StatusWidget(viewModel: AboutViewModel, useBlur: Boolean = false) {
                     contentDescription = stringResource(id = R.string.app_name),
                 )
             } else {
-                // Placeholder
-                Box(modifier = Modifier.size(56.dp))
+                Image(
+                    painter = painterResource(id = R.drawable.ic_sidelo_logo),
+                    modifier = Modifier.size(56.dp),
+                    contentDescription = stringResource(id = R.string.app_name),
+                )
             }
         },
         title = {
@@ -83,6 +86,18 @@ fun StatusWidget(viewModel: AboutViewModel, useBlur: Boolean = false) {
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(4.dp),
             ) {
+                Text(
+                    text = stringResource(id = R.string.app_tagline),
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+                Text(
+                    text = stringResource(id = R.string.app_brand),
+                    style = MaterialTheme.typography.bodySmall,
+                )
+                Text(
+                    text = stringResource(id = R.string.app_attribution),
+                    style = MaterialTheme.typography.bodySmall,
+                )
                 Text(
                     text = versionInfoText,
                     style = MaterialTheme.typography.bodyMedium,

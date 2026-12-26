@@ -11,6 +11,9 @@ import android.os.PowerManager
 import android.provider.Settings
 import androidx.annotation.StringRes
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.SizeTransform
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -487,8 +490,22 @@ fun MiuixInstallerPage(
                     targetState = stage.javaClass,
                     label = "MiuixSheetContentAnimation",
                     transitionSpec = {
-                        fadeIn(animationSpec = tween(durationMillis = 150)) togetherWith
-                            fadeOut(animationSpec = tween(durationMillis = 150))
+                        fadeIn(
+                            animationSpec = spring(
+                                dampingRatio = Spring.DampingRatioNoBouncy,
+                                stiffness = Spring.StiffnessMediumLow,
+                            ),
+                        ) togetherWith fadeOut(
+                            animationSpec = spring(
+                                dampingRatio = Spring.DampingRatioNoBouncy,
+                                stiffness = Spring.StiffnessMedium,
+                            ),
+                        ) using SizeTransform(clip = true) { _, _ ->
+                            spring(
+                                dampingRatio = Spring.DampingRatioNoBouncy,
+                                stiffness = Spring.StiffnessMediumLow,
+                            )
+                        }
                     },
                 ) { _ ->
                     when (stage) {
@@ -582,8 +599,22 @@ fun MiuixInstallerPage(
                                 targetState = prepareSubState,
                                 label = "PrepareContentVsSettingsVsPermissions",
                                 transitionSpec = {
-                                    fadeIn(animationSpec = tween(durationMillis = 150)) togetherWith
-                                        fadeOut(animationSpec = tween(durationMillis = 150))
+                                    fadeIn(
+                                        animationSpec = spring(
+                                            dampingRatio = Spring.DampingRatioNoBouncy,
+                                            stiffness = Spring.StiffnessMediumLow,
+                                        ),
+                                    ) togetherWith fadeOut(
+                                        animationSpec = spring(
+                                            dampingRatio = Spring.DampingRatioNoBouncy,
+                                            stiffness = Spring.StiffnessMedium,
+                                        ),
+                                    ) using SizeTransform(clip = true) { _, _ ->
+                                        spring(
+                                            dampingRatio = Spring.DampingRatioNoBouncy,
+                                            stiffness = Spring.StiffnessMediumLow,
+                                        )
+                                    }
                                 },
                             ) { subState ->
                                 when (subState) {

@@ -4,7 +4,7 @@ plugins {
 }
 
 installerxPublication {
-    description.set("Miuix widgets, OS4 glass navigation, and theme from InstallerX")
+    description.set("Miuix widgets, OS4 glass navigation, and theme from Sidelo")
 }
 
 android {

@@ -4,7 +4,7 @@ plugins {
 }
 
 installerxPublication {
-    description.set("Material 3 Expressive widgets and theme from InstallerX")
+    description.set("Material 3 Expressive widgets and theme from Sidelo")
 }
 
 android {

@@ -32,6 +32,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
 import com.rosan.installer.R
+import com.rosan.installer.core.env.AppConfig
 import com.rosan.installer.domain.settings.model.preferences.GithubUpdateChannel
 import com.rosan.installer.domain.settings.model.preferences.RootMode
 import com.rosan.installer.ui.miuix.widgets.MiuixErrorMessageSheet
@@ -149,7 +150,7 @@ fun MiuixUpdateDialog(showState: MutableState<Boolean>, onDismiss: () -> Unit) {
                     BasicComponent(
                         title = "GitHub",
                         onClick = {
-                            uriHandler.openUri("https://github.com/wxxsfxyzm/InstallerX-Revived/releases")
+                            uriHandler.openUri(AppConfig.SOURCE_RELEASES_URL)
                             onDismiss()
                         },
                         endActions = {
@@ -160,9 +161,9 @@ fun MiuixUpdateDialog(showState: MutableState<Boolean>, onDismiss: () -> Unit) {
                         },
                     )
                     BasicComponent(
-                        title = "Telegram",
+                        title = stringResource(R.string.github_issues),
                         onClick = {
-                            uriHandler.openUri("https://t.me/installerx_revived")
+                            uriHandler.openUri(AppConfig.SOURCE_ISSUES_URL)
                             onDismiss()
                         },
                         endActions = {

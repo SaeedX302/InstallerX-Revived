@@ -47,6 +47,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.rosan.installer.R
+import com.rosan.installer.core.env.AppConfig
 import com.rosan.installer.core.env.DeviceConfig
 import com.rosan.installer.domain.settings.model.config.Authorizer
 import com.rosan.installer.domain.settings.model.preferences.RootMode
@@ -236,7 +237,7 @@ fun HomePage(
                             iconPlaceholder = false,
                             title = stringResource(R.string.home_learn_more_installerx_title),
                             description = stringResource(R.string.home_learn_more_installerx_desc),
-                            onClick = { uriHandler.openUri("https://wxxsfxyzm.github.io/InstallerX-Revived-Website/") },
+                            onClick = { uriHandler.openUri(AppConfig.SOURCE_README_URL) },
                         )
                     }
                 }

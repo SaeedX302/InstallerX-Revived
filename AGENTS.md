@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This file defines repository-specific instructions for coding agents working on **InstallerX Revived**.
+This file defines repository-specific instructions for coding agents working on **Sidelo Installer**. Sidelo is based on InstallerX Revived.
 
 Use it to decide:
 
@@ -30,7 +30,7 @@ Do not duplicate or contradict those files casually. Update this file only for s
 
 ## Repository overview
 
-InstallerX Revived is a community-maintained Android installer with:
+Sidelo Installer is a community-maintained Android installer based on InstallerX Revived, with:
 
 * dialog, notification, and automatic installation flows,
 * support for APK, APKS, APKM, XAPK, APKs inside ZIP files, and batch APK installation,

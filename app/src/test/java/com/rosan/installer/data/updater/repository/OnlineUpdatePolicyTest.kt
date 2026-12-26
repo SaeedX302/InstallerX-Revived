@@ -48,7 +48,7 @@ class OnlineUpdatePolicyTest {
                 "html_url": "https://github.com/example/releases/tag/26.08.abcdef0",
                 "assets": [
                   {
-                    "name": "InstallerX-Revived-online-26.08.abcdef0.apk",
+                    "name": "Sidelo-Installer-online-26.08.abcdef0.apk",
                     "browser_download_url": "https://github.com/example/releases/download/26.08.abcdef0/app.apk"
                   }
                 ]
@@ -61,14 +61,14 @@ class OnlineUpdatePolicyTest {
         val apkAsset = release?.let(OnlineUpdatePolicy::selectOnlineApkAsset)
 
         assertEquals("26.08.abcdef0", release?.tagName)
-        assertEquals("InstallerX-Revived-online-26.08.abcdef0.apk", apkAsset?.name)
+        assertEquals("Sidelo-Installer-online-26.08.abcdef0.apk", apkAsset?.name)
     }
 
     @Test
     fun `unified release keeps the online APK asset contract`() {
-        val offline = asset("InstallerX-Revived-offline-26.08.abcdef0.apk")
+        val offline = asset("Sidelo-Installer-offline-26.08.abcdef0.apk")
         val sourceArchive = asset("source.zip")
-        val online = asset("InstallerX-Revived-online-26.08.abcdef0.APK")
+        val online = asset("Sidelo-Installer-online-26.08.abcdef0.APK")
         val release = release(assets = listOf(offline, sourceArchive, online))
 
         assertSame(online, OnlineUpdatePolicy.selectOnlineApkAsset(release))
@@ -77,7 +77,7 @@ class OnlineUpdatePolicyTest {
     @Test
     fun `remote version is parsed from CI asset and falls back to tag`() {
         val release = release(tag = "v26.08.1234567")
-        val asset = asset("InstallerX-Revived-online-26.08.abcdef0.apk")
+        val asset = asset("Sidelo-Installer-online-26.08.abcdef0.apk")
 
         assertEquals("26.08.abcdef0", OnlineUpdatePolicy.resolveRemoteVersion(release, asset))
         assertEquals("26.08.1234567", OnlineUpdatePolicy.resolveRemoteVersion(release, null))
@@ -86,7 +86,7 @@ class OnlineUpdatePolicyTest {
     @Test
     fun `download URL supports official and proxy channels`() {
         val asset = asset(
-            name = "InstallerX-Revived-online-26.08.abcdef0.apk",
+            name = "Sidelo-Installer-online-26.08.abcdef0.apk",
             url = "https://github.com/example/release.apk",
         )
 

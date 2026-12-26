@@ -132,7 +132,7 @@ fun AboutPage(useBlur: Boolean, viewModel: AboutViewModel = koinViewModel()) {
                             icon = AppIcons.ViewSourceCode,
                             title = stringResource(R.string.get_source_code),
                             description = stringResource(R.string.get_source_code_detail),
-                            onClick = { uriHandler.openUri("https://github.com/wxxsfxyzm/InstallerX-Revived") },
+                            onClick = { uriHandler.openUri(AppConfig.SOURCE_REPO_URL) },
                         )
                     }
                     item {
@@ -256,7 +256,7 @@ private fun BottomSheetContent(
         Button(
             onClick = {
                 haptic.performHapticFeedback(HapticFeedbackType.ContextClick)
-                uriHandler.openUri("https://github.com/wxxsfxyzm/InstallerX-Revived/releases")
+                uriHandler.openUri(AppConfig.SOURCE_RELEASES_URL)
             },
             modifier = Modifier.fillMaxWidth(),
         ) {
@@ -271,17 +271,17 @@ private fun BottomSheetContent(
         Button(
             onClick = {
                 haptic.performHapticFeedback(HapticFeedbackType.ContextClick)
-                uriHandler.openUri("https://t.me/installerx_revived")
+                uriHandler.openUri(AppConfig.SOURCE_ISSUES_URL)
             },
             modifier = Modifier.fillMaxWidth(),
         ) {
             Icon(
-                imageVector = ImageVector.vectorResource(R.drawable.ic_telegram),
-                contentDescription = "Telegram Icon",
+                imageVector = ImageVector.vectorResource(R.drawable.ic_github),
+                contentDescription = null,
                 modifier = Modifier.size(24.dp),
             )
             Spacer(modifier = Modifier.width(8.dp))
-            Text(text = "Telegram")
+            Text(text = stringResource(R.string.github_issues))
         }
         Spacer(modifier = Modifier.size(60.dp))
     }
