@@ -21,7 +21,7 @@ Sidelo 是一款现代 Android 软件包安装器，基于 InstallerX Revived，
 
 ## 文档
 
-完整用户指南、安装说明、高级选项、系统集成和 FAQ 统一维护在[文档站](https://github.com/SaeedX302/Sidelo-Installer)。
+完整用户指南、安装说明、高级选项、系统集成和 FAQ 统一维护在[README](https://github.com/SaeedX302/Sidelo-Installer/blob/main/docs/README.md)。
 
 ## 核心能力
 
@@ -48,11 +48,11 @@ Sidelo 是一款现代 Android 软件包安装器，基于 InstallerX Revived，
 ## 下载
 
 - **稳定版：** https://github.com/SaeedX302/Sidelo-Installer/releases/latest
-- **Alpha 构建：** https://github.com/SaeedX302/Sidelo-Installer/releases
+- **Preview 构建：** https://github.com/SaeedX302/Sidelo-Installer/releases
 - **CI 构建：** https://github.com/SaeedX302/Sidelo-Installer/actions/workflows/auto-preview-dev.yml
-- **Telegram 频道：** https://github.com/SaeedX302/Sidelo-Installer/issues
+- **GitHub Issues：** https://github.com/SaeedX302/Sidelo-Installer/issues
 
-反馈问题时请尽量使用最新 Alpha 或 CI 版本复现，因为 Stable 中的问题可能已经被修复。
+反馈问题时请尽量使用最新 Preview 或 CI 版本复现，因为 Stable 中的问题可能已经被修复。
 
 Sidelo 现在只发布一个 APK，联网功能由应用内设置控制。发布文件名继续保留 `online` 仅用于兼容旧版应用内更新客户端，不再代表独立的构建变体。
 
@@ -98,7 +98,7 @@ gpr.key=YOUR_PERSONAL_ACCESS_TOKEN
 
 ### 应该在哪里反馈问题或提问？
 
-可复现的 bug 和明确的 feature request 请提交到 [GitHub Issues](https://github.com/SaeedX302/Sidelo-Installer/issues)，如果有好的建议也欢迎提出。一般问题和兼容性讨论可以使用 [GitHub Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions) 或 [Telegram 频道](https://github.com/SaeedX302/Sidelo-Installer/issues)。
+可复现的 bug 和明确的 feature request 请提交到 [GitHub Issues](https://github.com/SaeedX302/Sidelo-Installer/issues)，如果有好的建议也欢迎提出。一般问题和兼容性讨论请使用 [GitHub Issues](https://github.com/SaeedX302/Sidelo-Installer/issues)。
 
 提交 issue 前请先阅读 [CONTRIBUTING.md](../CONTRIBUTING.md)，并按要求提供日志和复现信息。
 
@@ -118,7 +118,7 @@ gpr.key=YOUR_PERSONAL_ACCESS_TOKEN
 
 这是高风险高级操作。简要来说，可以在核心破解后覆盖安装 APK，也可以刷入匹配模块，或在打包 `super` / 制作 ROM 时内置匹配包。刷入或打包前必须确认包名、挂载路径和权限文件与当前 ROM 完全匹配。
 
-详见系统集成文档：https://github.com/SaeedX302/Sidelo-Installerguide/system-integration
+详见系统集成文档：https://github.com/SaeedX302/Sidelo-Installer/blob/main/docs/README.md
 
 ## 本地化
 
@@ -144,13 +144,3 @@ Sidelo 基于 [GNU General Public License v3](http://www.gnu.org/licenses/gpl-3.
 - [zacharee/InstallWithOptions](https://github.com/zacharee/InstallWithOptions)
 - [vvb2060/PackageInstaller](https://github.com/vvb2060/PackageInstaller)
 - [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix)
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=SaeedX302%2FSidelo-Installer&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&theme=dark&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
- </picture>
-</a>

@@ -569,7 +569,7 @@
     <string name="uninstall_progress_text">Deinstallieren...</string>
     <string name="uninstall_enter_package_name">Geben Sie den Paketnamen zum Deinstallieren ein</string>
     <string name="lab_module_flashing_show_art">ASCII-Kunst anzeigen</string>
-    <string name="lab_module_flashing_show_art_desc">Display Sidelo ASCII-Kunst, wenn die Installation startet</string>
+    <string name="lab_module_flashing_show_art_desc">Sidelo-ASCII-Kunst anzeigen, wenn die Installation startet</string>
     <string name="installer_settings_require_biometric_auth">Biometrische Authentifizierung erforderlich, um installiert zu werden</string>
     <string name="installer_settings_require_biometric_auth_desc">Biometrische Authentifizierung bei der Installation erforderlich</string>
     <string name="uninstaller_settings_require_biometric_auth">Biometrische Authentifizierung erforderlich, um sie zu deinstallieren</string>

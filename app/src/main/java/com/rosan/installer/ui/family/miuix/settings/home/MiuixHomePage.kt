@@ -226,7 +226,7 @@ fun MiuixHomePage(
                                     contentDescription = null,
                                 )
                             },
-                            onClick = { uriHandler.openUri(AppConfig.SOURCE_REPO_URL) },
+                            onClick = { uriHandler.openUri(AppConfig.SOURCE_README_URL) },
                         )
                     }
                 }

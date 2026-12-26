@@ -21,7 +21,7 @@ Está diseñado para reemplazar instaladores stock u OEM limitados con una inter
 
 ## Documentación
 
-La guía de usuario completa, instrucciones de instalación, opciones avanzadas, notas de integración del sistema y FAQ se mantienen en el [sitio de documentación](https://github.com/SaeedX302/Sidelo-Installer).
+La guía de usuario completa, instrucciones de instalación, opciones avanzadas, notas de integración del sistema y FAQ se mantienen en el [README](https://github.com/SaeedX302/Sidelo-Installer/blob/main/docs/README.md).
 
 ## Capacidades principales
 
@@ -47,11 +47,11 @@ Soporte limitado significa que Sidelo puede funcionar, pero algunas funciones pu
 ## Descargas
 
 - **Versiones estables:** https://github.com/SaeedX302/Sidelo-Installer/releases/latest
-- **Versiones Alpha:** https://github.com/SaeedX302/Sidelo-Installer/releases
+- **Versiones Preview:** https://github.com/SaeedX302/Sidelo-Installer/releases
 - **Compilaciones CI:** https://github.com/SaeedX302/Sidelo-Installer/actions/workflows/auto-preview-dev.yml
-- **Canal de Telegram:** https://github.com/SaeedX302/Sidelo-Installer/issues
+- **GitHub Issues:** https://github.com/SaeedX302/Sidelo-Installer/issues
 
-Al reportar errores, intenta reproducirlos con la versión Alpha o CI más reciente siempre que sea posible, porque el problema puede estar ya corregido respecto a Stable.
+Al reportar errores, intenta reproducirlos con la versión Preview o CI más reciente siempre que sea posible, porque el problema puede estar ya corregido respecto a Stable.
 
 Sidelo se publica ahora como un único APK. El acceso a la red se controla mediante un ajuste dentro de la aplicación. El nombre del archivo publicado conserva `online` únicamente por compatibilidad con clientes antiguos de actualización dentro de la aplicación; ya no identifica una variante de compilación independiente.
 
@@ -97,7 +97,7 @@ Para una compilación de prueba estilo PR con un identificador de aplicación se
 
 ### ¿Dónde debo reportar errores o hacer preguntas?
 
-Usa [GitHub Issues](https://github.com/SaeedX302/Sidelo-Installer/issues) para bugs reproducibles y feature requests concretas. Las buenas sugerencias también son bienvenidas. Usa [GitHub Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions) o el [canal de Telegram](https://github.com/SaeedX302/Sidelo-Installer/issues) para preguntas generales y discusiones de compatibilidad.
+Usa [GitHub Issues](https://github.com/SaeedX302/Sidelo-Installer/issues) para bugs reproducibles y feature requests concretas. Las buenas sugerencias también son bienvenidas. Usa [GitHub Issues](https://github.com/SaeedX302/Sidelo-Installer/issues) para preguntas generales y discusiones de compatibilidad.
 
 Antes de abrir un issue, lee [CONTRIBUTING.md](../CONTRIBUTING.md) para conocer los logs y detalles de reproducción requeridos.
 
@@ -117,7 +117,7 @@ Algunas ROM restringen agresivamente los servicios en segundo plano. Configura S
 
 Es un flujo avanzado de alto riesgo. En resumen: usa Core Patch para sobrescribir el APK, flashea un módulo compatible o integra el paquete correspondiente en `super` / una compilación de ROM. Antes de flashear o empaquetar, verifica el nombre de paquete, la ruta de montaje y el archivo de permisos de tu ROM.
 
-Consulta la guía de integración del sistema: https://github.com/SaeedX302/Sidelo-Installerguide/system-integration
+Consulta la guía de integración del sistema: https://github.com/SaeedX302/Sidelo-Installer/blob/main/docs/README.md
 
 ## Localización
 
@@ -143,13 +143,3 @@ Este proyecto usa código de, o se basa en la implementación de, los siguientes
 - [zacharee/InstallWithOptions](https://github.com/zacharee/InstallWithOptions)
 - [vvb2060/PackageInstaller](https://github.com/vvb2060/PackageInstaller)
 - [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix)
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=SaeedX302%2FSidelo-Installer&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&theme=dark&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
- </picture>
-</a>

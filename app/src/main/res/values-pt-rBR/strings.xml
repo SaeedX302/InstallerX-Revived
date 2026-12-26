@@ -569,7 +569,7 @@
     <string name="uninstall_enter_package_name">Digite o nome do pacote para desinstalar</string>
     <string name="installer_notification_tap_to_disable">Notificação de serviço em primeiro plano, toque para desativar</string>
     <string name="lab_module_flashing_show_art">Exibir arte ASCII</string>
-    <string name="lab_module_flashing_show_art_desc">O Sidelo exibe a arte ASCII “Revived” assim que a instalação é iniciada</string>
+    <string name="lab_module_flashing_show_art_desc">Exibir a arte ASCII do Sidelo quando a instalação começar</string>
     <string name="installer_settings_require_biometric_auth">Exigir Autenticação Biométrica para Instalar</string>
     <string name="installer_settings_require_biometric_auth_desc">Exigir autenticação biométrica ao instalar pacotes</string>
     <string name="uninstaller_settings_require_biometric_auth">Exigir Autenticação Biométrica para Desinstalar</string>

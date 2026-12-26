@@ -91,6 +91,7 @@
     <string name="update_available">有可用更新：%1$s</string>
     <string name="get_update_directly">直接更新</string>
     <string name="get_update_directly_desc">直接从 Github 安装更新，不会留下缓存</string>
+    <string name="github_issues" translatable="false">GitHub Issues</string>
     <string name="get_source_code">查看源代码</string>
     <string name="get_source_code_detail">在 GitHub 上查看源代码</string>
     <string name="save_logs">存储日志文件</string>

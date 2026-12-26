@@ -161,7 +161,7 @@ fun MiuixUpdateDialog(showState: MutableState<Boolean>, onDismiss: () -> Unit) {
                         },
                     )
                     BasicComponent(
-                        title = "GitHub Issues",
+                        title = stringResource(R.string.github_issues),
                         onClick = {
                             uriHandler.openUri(AppConfig.SOURCE_ISSUES_URL)
                             onDismiss()

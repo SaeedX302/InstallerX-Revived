@@ -277,11 +277,11 @@ private fun BottomSheetContent(
         ) {
             Icon(
                 imageVector = ImageVector.vectorResource(R.drawable.ic_github),
-                contentDescription = "GitHub Issues Icon",
+                contentDescription = null,
                 modifier = Modifier.size(24.dp),
             )
             Spacer(modifier = Modifier.width(8.dp))
-            Text(text = "GitHub Issues")
+            Text(text = stringResource(R.string.github_issues))
         }
         Spacer(modifier = Modifier.size(60.dp))
     }

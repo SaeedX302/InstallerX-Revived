@@ -500,7 +500,7 @@ fun MiuixInstallerPage(
                                 dampingRatio = Spring.DampingRatioNoBouncy,
                                 stiffness = Spring.StiffnessMedium,
                             ),
-                        ) using SizeTransform(clip = false) { _, _ ->
+                        ) using SizeTransform(clip = true) { _, _ ->
                             spring(
                                 dampingRatio = Spring.DampingRatioNoBouncy,
                                 stiffness = Spring.StiffnessMediumLow,
@@ -609,7 +609,7 @@ fun MiuixInstallerPage(
                                             dampingRatio = Spring.DampingRatioNoBouncy,
                                             stiffness = Spring.StiffnessMedium,
                                         ),
-                                    ) using SizeTransform(clip = false) { _, _ ->
+                                    ) using SizeTransform(clip = true) { _, _ ->
                                         spring(
                                             dampingRatio = Spring.DampingRatioNoBouncy,
                                             stiffness = Spring.StiffnessMediumLow,

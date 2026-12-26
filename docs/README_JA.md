@@ -21,7 +21,7 @@ Sidelo は、モダンな Android パッケージインストーラーであり�
 
 ## ドキュメント
 
-完全なユーザーガイド、インストール手順、高度なオプション、システム統合の注意事項、FAQ は [ドキュメントサイト](https://github.com/SaeedX302/Sidelo-Installer) で管理されています。
+完全なユーザーガイド、インストール手順、高度なオプション、システム統合の注意事項、FAQ は [README](https://github.com/SaeedX302/Sidelo-Installer/blob/main/docs/README.md) で管理されています。
 
 ## 主な機能
 
@@ -47,11 +47,11 @@ Sidelo は、モダンな Android パッケージインストーラーであり�
 ## ダウンロード
 
 - **安定版:** https://github.com/SaeedX302/Sidelo-Installer/releases/latest
-- **Alpha ビルド:** https://github.com/SaeedX302/Sidelo-Installer/releases
+- **Preview ビルド:** https://github.com/SaeedX302/Sidelo-Installer/releases
 - **CI ビルド:** https://github.com/SaeedX302/Sidelo-Installer/actions/workflows/auto-preview-dev.yml
-- **Telegram チャンネル:** https://github.com/SaeedX302/Sidelo-Installer/issues
+- **GitHub Issues:** https://github.com/SaeedX302/Sidelo-Installer/issues
 
-不具合を報告する場合は、Stable では既に修正済みの可能性があるため、可能な限り最新の Alpha または CI ビルドで再現してください。
+不具合を報告する場合は、Stable では既に修正済みの可能性があるため、可能な限り最新の Preview または CI ビルドで再現してください。
 
 Sidelo は現在、単一の APK として公開されています。ネットワークアクセスはアプリ内設定で制御されます。公開ファイル名の `online` は古いアプリ内更新クライアントとの互換性のためだけに残されており、独立したビルドバリアントを示すものではありません。
 
@@ -97,7 +97,7 @@ gpr.key=YOUR_PERSONAL_ACCESS_TOKEN
 
 ### 不具合報告や質問はどこで行えばよいですか？
 
-再現可能な不具合や具体的な feature request は [GitHub Issues](https://github.com/SaeedX302/Sidelo-Installer/issues) に投稿してください。良い提案も歓迎します。一般的な質問や互換性に関する相談は [GitHub Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions) または [Telegram チャンネル](https://github.com/SaeedX302/Sidelo-Installer/issues) を利用してください。
+再現可能な不具合や具体的な feature request は [GitHub Issues](https://github.com/SaeedX302/Sidelo-Installer/issues) に投稿してください。良い提案も歓迎します。一般的な質問や互換性に関する相談は [GitHub Issues](https://github.com/SaeedX302/Sidelo-Installer/issues) を利用してください。
 
 Issue を作成する前に、必要なログと再現情報について [CONTRIBUTING.md](../CONTRIBUTING.md) を読んでください。
 
@@ -117,7 +117,7 @@ Issue を作成する前に、必要なログと再現情報について [CONTRI
 
 これは高リスクな上級者向けワークフローです。概要としては、Core Patch で APK を上書きする、対応モジュールをフラッシュする、または該当パッケージを `super` / ROM ビルドに組み込みます。フラッシュや組み込みの前に、ROM のパッケージ名、マウントパス、権限ファイルを確認してください。
 
-詳細はシステム統合ガイドを参照してください: https://github.com/SaeedX302/Sidelo-Installerguide/system-integration
+詳細はシステム統合ガイドを参照してください: https://github.com/SaeedX302/Sidelo-Installer/blob/main/docs/README.md
 
 ## ローカライズ
 
@@ -143,13 +143,3 @@ Sidelo を基に作業する場合、使用する特定のソースバージョ�
 - [zacharee/InstallWithOptions](https://github.com/zacharee/InstallWithOptions)
 - [vvb2060/PackageInstaller](https://github.com/vvb2060/PackageInstaller)
 - [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix)
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=SaeedX302%2FSidelo-Installer&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&theme=dark&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
- </picture>
-</a>

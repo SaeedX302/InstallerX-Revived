@@ -237,7 +237,7 @@ fun HomePage(
                             iconPlaceholder = false,
                             title = stringResource(R.string.home_learn_more_installerx_title),
                             description = stringResource(R.string.home_learn_more_installerx_desc),
-                            onClick = { uriHandler.openUri(AppConfig.SOURCE_REPO_URL) },
+                            onClick = { uriHandler.openUri(AppConfig.SOURCE_README_URL) },
                         )
                     }
                 }

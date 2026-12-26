@@ -95,6 +95,7 @@
     <string name="update_available">Update Available: %1$s</string>
     <string name="get_update_directly">Get update directly</string>
     <string name="get_update_directly_desc">Get update directly from GitHub and install, no cache will be left</string>
+    <string name="github_issues" translatable="false">GitHub Issues</string>
     <string name="get_source_code">Check for source code</string>
     <string name="get_source_code_detail">Check for source code on GitHub</string>
     <string name="save_logs">Save Logs</string>

@@ -16,6 +16,7 @@ object AppConfig {
     const val SOURCE_REPO_OWNER = "SaeedX302"
     const val SOURCE_REPO_NAME = "Sidelo-Installer"
     const val SOURCE_REPO_URL = "https://github.com/$SOURCE_REPO_OWNER/$SOURCE_REPO_NAME"
+    const val SOURCE_README_URL = "$SOURCE_REPO_URL/blob/main/docs/README.md"
     const val SOURCE_RELEASES_URL = "$SOURCE_REPO_URL/releases"
     const val SOURCE_ISSUES_URL = "$SOURCE_REPO_URL/issues"
     val isDebug: Boolean = BuildConfig.DEBUG

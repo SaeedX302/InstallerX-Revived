@@ -47,11 +47,11 @@
     <string name="ignore_battery_optimizations_desc">Sıkı arka plan politikalarına sahip ROM\'larda kullanışlıdır. Bildirim takılı kalırsa, pil optimizasyonunu göz ardı etmeyi deneyin</string>
     <string name="ignore_battery_optimizations_desc_disabled">Zaten Yoksayıldı</string>
     <string name="lock_default_installer">Varsayılan yükleyici olarak ayarla</string>
-    <string name="lock_default_installer_desc">APK\'ları yüklemek için Sidelo\'i varsayılan uygulama olarak ayarla</string>
+    <string name="lock_default_installer_desc">APK\'ları yüklemek için Sidelo\'yu varsayılan uygulama olarak ayarla</string>
     <string name="lock_default_installer_success">Başarıyla varsayılan yükleyici olarak ayarlandı</string>
     <string name="lock_default_installer_failed">Varsayılan yükleyici olarak ayarlanamadı</string>
     <string name="unlock_default_installer">Varsayılan yükleyici ayarını kaldır</string>
-    <string name="unlock_default_installer_desc">APK\'ları yüklemek için Sidelo\'in varsayılan yükleyici ayarını kaldırır</string>
+    <string name="unlock_default_installer_desc">APK\'ları yüklemek için Sidelo\'nun varsayılan yükleyici ayarını kaldırır</string>
     <string name="unlock_default_installer_success">Başarıyla varsayılan yükleyici ayarı kaldırıldı</string>
     <string name="unlock_default_installer_failed">Varsayılan yükleyici ayarı kaldırılamadı</string>
     <string name="details">Detaylar</string>
@@ -407,7 +407,7 @@
     <string name="installer_package_min_sdk_label">Min SDK:</string>
     <string name="installer_package_target_sdk_label">Hedef SDK:</string>
     <string name="exception_uninstall_failed_internal_error">Paket Yöneticisi iç hatası</string>
-    <string name="uninstall_title">Sidelo\'ı Kaldır</string>
+    <string name="uninstall_title">Sidelo\'yu Kaldır</string>
     <string name="uninstall_content">Bu uygulamayı kaldırırsanız, Sidelo üzerinden artık uygulama yükleyemezsiniz.</string>
     <string name="config_label_install_options_desc">Kaynak, kullanıcı gibi yükleme parametrelerini yapılandırın</string>
     <string name="collapse">Daralt</string>
@@ -733,7 +733,7 @@
     <string name="priv_page_notice_desc">Bu ayar, uygulamanın ayrıcalıklı işlemler için kullanacağı yetkilendiriciyi kontrol eder. Yükleme profilleri, uygulamaları yüklerken kullanılan yetkilendiriciyi kontrol eder ve bu amaçla bu genel ayarı geçersiz kılabilir.</string>
     <string name="setting_lsposed_module_desc">Üçüncü taraf bir Xposed modülü aracılığıyla varsayılan yükleyiciyi zorladıysanız bunu etkinleştirin. Bu, dahili durum kontrolünü devre dışı bırakır ve ana sayfa sürekli Etkin olarak görünür</string>
     <string name="priv_page_what_is_this_desc">Bu bölüm, bu uygulama için mevcut tüm yetkilendirme yöntemlerini algılar ve ayrıcalıklı işlemler için kullanılacak varsayılan yöntemi seçmenize olanak tanır. Burada yalnızca kullanılabilirlik kontrol edilir; gerekli izinler, uygulama gerçekten ihtiyaç duyduğunda talep edilecektir.</string>
-    <string name="exception_initiator_not_visible">Paket görünürlük kısıtlamaları nedeniyle izin reddedildi. Yüklemeyi talep eden uygulama Sidelo\'den gizlenmiştir. \'Hide My Applist\' gibi modüller kullanıyorsanız, lütfen Sidelo\'i izin verilenler listesine ekleyin</string>
+    <string name="exception_initiator_not_visible">Paket görünürlük kısıtlamaları nedeniyle izin reddedildi. Yüklemeyi talep eden uygulama Sidelo\'dan gizlenmiştir. \'Hide My Applist\' gibi modüller kullanıyorsanız, lütfen Sidelo\'yu izin verilenler listesine ekleyin</string>
     <string name="installer_settings_xposed_detection">Xposed Tespiti</string>
     <string name="config_detect_xposed_module">Xposed modüllerini tespit et</string>
     <string name="config_detect_xposed_module_desc">Yükleme sırasında Xposed modülü bilgilerini algıla ve göster</string>
@@ -756,7 +756,7 @@
     <string name="long_click_background_install_desc">Yükle düğmesine uzun basıldığında arka plan</string>
     <string name="home_learn_more_title">Daha fazla bilgi edin</string>
     <string name="home_learn_more_installerx_title">Sidelo hakkında bilgi edin</string>
-    <string name="home_learn_more_installerx_desc">Sidelo\'ı nasıl yapılandıracağınızı ve kullanacağınızı öğrenin</string>
+    <string name="home_learn_more_installerx_desc">Sidelo\'yu nasıl yapılandıracağınızı ve kullanacağınızı öğrenin</string>
     <string name="history">Geçmiş</string>
     <string name="history_empty_title">Henüz kayıt yok</string>
     <string name="history_empty_desc">Bir işlem tamamlandıktan sonra yükleme ve kaldırma kayıtları burada görünecek.</string>
@@ -923,7 +923,7 @@
     <string name="installer_writing">Yazılıyor…</string>
     <string name="self_update_install_success">Sidelo başarıyla güncellendi</string>
     <string name="allow_internet_access">İnternet erişimine izin ver</string>
-    <string name="allow_internet_access_desc">Sidelo\'in ağ bağlantılarından güncellemeleri kontrol etmesine ve APK dosyalarını indirmesine izin verin</string>
+    <string name="allow_internet_access_desc">Sidelo\'nun ağ bağlantılarından güncellemeleri kontrol etmesine ve APK dosyalarını indirmesine izin verin</string>
     <string name="network_access">Ağ erişimi</string>
     <string name="network_settings">Ağ ayarları</string>
     <string name="network_settings_internet_access_enabled_desc">Uygulama internete erişebilir</string>

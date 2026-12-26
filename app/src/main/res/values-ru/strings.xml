@@ -307,7 +307,7 @@
     <string name="theme_settings_ui_style">Стиль UI</string>
     <string name="unarchive">Разархивировать</string>
     <string name="unlock_default_installer">Отменить установку как установщик по умолчанию</string>
-    <string name="unlock_default_installer_desc">Восстановлен Sidelo как установщик по умолчанию для установки APKs</string>
+    <string name="unlock_default_installer_desc">Отменить использование Sidelo в качестве установщика по умолчанию для установки APK</string>
     <string name="unlock_default_installer_failed">Не удалось отменить как установщик по умолчанию</string>
     <string name="unlock_default_installer_success">Успешно отменен как установщик по умолчанию</string>
     <string name="unstable">Нестабильный</string>
@@ -573,7 +573,7 @@
     <string name="installer_error_mixed_selection">Невозможно установить приложения и модули одновременно</string>
     <string name="installer_error_multiple_modules">Невозможно установить несколько модулей сразу</string>
     <string name="lab_module_flashing_show_art">Показывать ASCII-арт</string>
-    <string name="lab_module_flashing_show_art_desc">Отображать Sidelo восстановленного ASCII-изображения во время начала установки</string>
+    <string name="lab_module_flashing_show_art_desc">Показывать ASCII-арт Sidelo при запуске установки</string>
     <string name="lab_http_profile">Политика безопасности HTTP</string>
     <string name="lab_http_profile_secure">Только безопасные соединения (HTTPS)</string>
     <string name="lab_http_profile_local">Разрешить открытый текст локально</string>
