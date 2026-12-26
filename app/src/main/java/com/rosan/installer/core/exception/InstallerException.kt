@@ -5,7 +5,7 @@ package com.rosan.installer.core.exception
 import androidx.annotation.StringRes
 
 /**
- * The root exception to InstallerX-Revived
+ * The root exception to Sidelo Installer
  * Every Custom Exception should extend this Exception
  */
 abstract class InstallerException : RuntimeException {

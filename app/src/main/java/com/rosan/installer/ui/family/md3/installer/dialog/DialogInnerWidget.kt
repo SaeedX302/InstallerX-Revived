@@ -3,6 +3,12 @@
 package com.rosan.installer.ui.family.md3.installer.dialog
 
 import android.annotation.SuppressLint
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.togetherWith
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -39,7 +45,26 @@ fun dialogInnerWidget(params: DialogInnerParams): @Composable (() -> Unit)? = if
     null
 } else {
     {
-        params.content.invoke()
+        AnimatedContent(
+            targetState = params,
+            contentKey = { it.id },
+            transitionSpec = {
+                fadeIn(
+                    animationSpec = spring(
+                        dampingRatio = Spring.DampingRatioNoBouncy,
+                        stiffness = Spring.StiffnessMediumLow,
+                    ),
+                ) togetherWith fadeOut(
+                    animationSpec = spring(
+                        dampingRatio = Spring.DampingRatioNoBouncy,
+                        stiffness = Spring.StiffnessMedium,
+                    ),
+                )
+            },
+            label = "DialogInnerTransition",
+        ) { current ->
+            current.content?.invoke()
+        }
     }
 }
 

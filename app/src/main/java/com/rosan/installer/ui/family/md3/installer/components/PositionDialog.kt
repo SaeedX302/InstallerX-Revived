@@ -104,7 +104,7 @@ fun PositionDialog(
                         val animatedButtonHeight by animateDpAsState(
                             targetValue = buttonHeight,
                             animationSpec = spring(
-                                dampingRatio = Spring.DampingRatioLowBouncy,
+                                dampingRatio = Spring.DampingRatioNoBouncy,
                                 stiffness = Spring.StiffnessMediumLow,
                             ),
                             label = "button_height",
@@ -141,8 +141,8 @@ fun PositionDialog(
                                 .padding(bottom = animatedButtonHeight.coerceAtLeast(0.dp))
                                 .animateContentSize(
                                     animationSpec = spring(
-                                        dampingRatio = Spring.DampingRatioMediumBouncy,
-                                        stiffness = Spring.StiffnessLow,
+                                        dampingRatio = Spring.DampingRatioNoBouncy,
+                                        stiffness = Spring.StiffnessMediumLow,
                                     ),
                                 ),
                         ) {

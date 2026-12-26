@@ -1,23 +1,27 @@
-# InstallerX Revived (Community Edition)
+# Sidelo Installer
+
+**Sidelo by TSun Studio** · Install. Manage. Control.
+
+Based on InstallerX Revived.
 
 [English](README.md) | **简体中文** | [Español](README_ES.md) | [日本語](README_JA.md) | [Deutsch](README_DE.md)
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Latest Release](https://img.shields.io/github/v/release/wxxsfxyzm/InstallerX?label=稳定版)](https://github.com/wxxsfxyzm/InstallerX/releases/latest)
-[![Prerelease](https://img.shields.io/github/v/release/wxxsfxyzm/InstallerX?include_prereleases&label=测试版)](https://github.com/wxxsfxyzm/InstallerX/releases)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/installerx_revived)
+[![Latest Release](https://img.shields.io/github/v/release/SaeedX302/Sidelo-Installer?label=稳定版)](https://github.com/SaeedX302/Sidelo-Installer/releases/latest)
+[![Prerelease](https://img.shields.io/github/v/release/SaeedX302/Sidelo-Installer?include_prereleases&label=测试版)](https://github.com/SaeedX302/Sidelo-Installer/releases)
+[![Issues](https://img.shields.io/badge/GitHub-Issues-blue)](https://github.com/SaeedX302/Sidelo-Installer/issues)
 
 > A modern and functional Android app installer. (You know some birds are not meant to be caged, their feathers are just too bright.)
 
-一款应用安装程序，为什么不试试 **InstallerX**？
+一款应用安装程序，为什么不试试 **Sidelo**？
 
-InstallerX Revived 是一款现代 Android 软件包安装器，也是原 [InstallerX](https://github.com/iamr0s/InstallerX) 项目的社区维护续作。
+Sidelo 是一款现代 Android 软件包安装器，基于 InstallerX Revived，并延续原 [InstallerX](https://github.com/iamr0s/InstallerX) 项目。
 
 它旨在替代功能受限的原生或 OEM 安装器，提供更完整的包格式支持、更清晰的安装界面、可按来源定制的配置文件，以及基于 Shizuku、Root、Dhizuku 或系统包管理器模式的特权工作流。
 
 ## 文档
 
-完整用户指南、安装说明、高级选项、系统集成和 FAQ 统一维护在[文档站](https://wxxsfxyzm.github.io/InstallerX-Revived-Website/zh/)。
+完整用户指南、安装说明、高级选项、系统集成和 FAQ 统一维护在[文档站](https://github.com/SaeedX302/Sidelo-Installer)。
 
 ## 核心能力
 
@@ -28,7 +32,7 @@ InstallerX Revived 是一款现代 Android 软件包安装器，也是原 [Insta
   - **Root：** 能以最高权限执行所有特权操作，但冷启动 `app_process` 时性能通常略弱。
   - **Shizuku：** 根据激活方式获得 shell 或 root 权限，通常比直接 Root 响应更快。
   - **Dhizuku：** 受 DevicePolicyManager API 限制，可完成锁定安装器、安装应用等部分操作，但面对其他特权场景能力有限。
-  - **无特权：** 完全受系统限制，但 InstallerX 作为系统包管理器运行时可以获得静默安装能力。
+  - **无特权：** 完全受系统限制，但 Sidelo 作为系统包管理器运行时可以获得静默安装能力。
 - **配置文件：** 定义安装和卸载请求如何处理，包括安装模式、授权覆盖、安装者/请求方信息、目标用户、DexOpt、自动删除、分包选择、黑名单策略和签名门禁。
 - **系统集成：** 可从首页状态卡进入默认安装器页面完成锁定，必要时配合 [InxLocker](https://github.com/Chimioo/InxLocker) 等 LSPosed 模块，也可由高级用户作为系统包管理器替换系统安装器。
 - **现代界面：** Material 3 Expressive 与 Miuix 两套界面，深色模式、动态取色、高级调色板、系统图标包、多彩对话框、标准通知、实时活动，以及在支持的小米设备上以小米超级岛发送通知。
@@ -39,22 +43,22 @@ InstallerX Revived 是一款现代 Android 软件包安装器，也是原 [Insta
 - **完整支持：** Android SDK 34 - 37.0
 - **有限支持：** Android SDK 26 - 33
 
-有限支持表示 InstallerX 可能可以运行，但部分功能会受到 Android 框架、OEM 系统或授权方式限制。
+有限支持表示 Sidelo 可能可以运行，但部分功能会受到 Android 框架、OEM 系统或授权方式限制。
 
 ## 下载
 
-- **稳定版：** https://github.com/wxxsfxyzm/InstallerX-Revived/releases/latest
-- **Alpha 构建：** https://github.com/wxxsfxyzm/InstallerX/releases
-- **CI 构建：** https://github.com/wxxsfxyzm/InstallerX-Revived/actions/workflows/auto-preview-dev.yml
-- **Telegram 频道：** https://t.me/installerx_revived
+- **稳定版：** https://github.com/SaeedX302/Sidelo-Installer/releases/latest
+- **Alpha 构建：** https://github.com/SaeedX302/Sidelo-Installer/releases
+- **CI 构建：** https://github.com/SaeedX302/Sidelo-Installer/actions/workflows/auto-preview-dev.yml
+- **Telegram 频道：** https://github.com/SaeedX302/Sidelo-Installer/issues
 
 反馈问题时请尽量使用最新 Alpha 或 CI 版本复现，因为 Stable 中的问题可能已经被修复。
 
-InstallerX 现在只发布一个 APK，联网功能由应用内设置控制。发布文件名继续保留 `online` 仅用于兼容旧版应用内更新客户端，不再代表独立的构建变体。
+Sidelo 现在只发布一个 APK，联网功能由应用内设置控制。发布文件名继续保留 `online` 仅用于兼容旧版应用内更新客户端，不再代表独立的构建变体。
 
 ## 构建项目
 
-InstallerX Revived 是 Android Gradle 项目。
+Sidelo 是 Android Gradle 项目。
 
 ### 环境要求
 
@@ -94,27 +98,27 @@ gpr.key=YOUR_PERSONAL_ACCESS_TOKEN
 
 ### 应该在哪里反馈问题或提问？
 
-可复现的 bug 和明确的 feature request 请提交到 [GitHub Issues](https://github.com/wxxsfxyzm/InstallerX-Revived/issues)，如果有好的建议也欢迎提出。一般问题和兼容性讨论可以使用 [GitHub Discussions](https://github.com/wxxsfxyzm/InstallerX-Revived/discussions) 或 [Telegram 频道](https://t.me/installerx_revived)。
+可复现的 bug 和明确的 feature request 请提交到 [GitHub Issues](https://github.com/SaeedX302/Sidelo-Installer/issues)，如果有好的建议也欢迎提出。一般问题和兼容性讨论可以使用 [GitHub Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions) 或 [Telegram 频道](https://github.com/SaeedX302/Sidelo-Installer/issues)。
 
 提交 issue 前请先阅读 [CONTRIBUTING.md](../CONTRIBUTING.md)，并按要求提供日志和复现信息。
 
-### 无法锁定 InstallerX 为默认安装器？
+### 无法锁定 Sidelo 为默认安装器？
 
 部分 OEM 系统会严格限制默认安装器。请从首页状态卡进入默认安装器页面后尝试锁定。如果 ROM 仍然阻止锁定，请配合 [InxLocker](https://github.com/Chimioo/InxLocker) 等 LSPosed 模块使用。
 
 ### HyperOS 提示安装系统应用需要有效安装者？
 
-这是 OEM 安全限制。InstallerX 可以通过配置文件声明安装者信息，并在 HyperOS 上默认使用 `com.android.shell` 作为兼容安装者包名。该功能需要 Shizuku 或 Root，Dhizuku 不支持。
+这是 OEM 安全限制。Sidelo 可以通过配置文件声明安装者信息，并在 HyperOS 上默认使用 `com.android.shell` 作为兼容安装者包名。该功能需要 Shizuku 或 Root，Dhizuku 不支持。
 
 ### 通知安装进度卡住？
 
-部分 ROM 对后台服务限制很严格。如果通知安装卡住，请将 InstallerX 的后台电量策略设为无限制。InstallerX 会在安装任务结束后短时间内清理前台服务。
+部分 ROM 对后台服务限制很严格。如果通知安装卡住，请将 Sidelo 的后台电量策略设为无限制。Sidelo 会在安装任务结束后短时间内清理前台服务。
 
 ### 如何替换系统包管理器？
 
 这是高风险高级操作。简要来说，可以在核心破解后覆盖安装 APK，也可以刷入匹配模块，或在打包 `super` / 制作 ROM 时内置匹配包。刷入或打包前必须确认包名、挂载路径和权限文件与当前 ROM 完全匹配。
 
-详见系统集成文档：https://wxxsfxyzm.github.io/InstallerX-Revived-Website/zh/guide/system-integration
+详见系统集成文档：https://github.com/SaeedX302/Sidelo-Installerguide/system-integration
 
 ## 本地化
 
@@ -126,9 +130,9 @@ gpr.key=YOUR_PERSONAL_ACCESS_TOKEN
 
 Copyright (C) [iamr0s](https://github.com/iamr0s) and [InstallerX Revived Contributors](https://github.com/wxxsfxyzm/InstallerX-Revived/graphs/contributors)
 
-InstallerX Revived 基于 [GNU General Public License v3](http://www.gnu.org/licenses/gpl-3.0) 开源。
+Sidelo 基于 [GNU General Public License v3](http://www.gnu.org/licenses/gpl-3.0) 开源。
 
-如果你基于 InstallerX Revived 进行开发，需要遵循你所使用的具体源码版本对应的开源协议。
+如果你基于 Sidelo 进行开发，需要遵循你所使用的具体源码版本对应的开源协议。
 
 ## 致谢
 
@@ -143,10 +147,10 @@ InstallerX Revived 基于 [GNU General Public License v3](http://www.gnu.org/lic
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=wxxsfxyzm%2FInstallerX-Revived&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=SaeedX302%2FSidelo-Installer&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=wxxsfxyzm/InstallerX-Revived&type=date&theme=dark&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=wxxsfxyzm/InstallerX-Revived&type=date&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=wxxsfxyzm/InstallerX-Revived&type=date&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&theme=dark&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SaeedX302/Sidelo-Installer&type=date&legend=top-left&sealed_token=NIZn5WH0-dVDGHKTPTVKAke10T3j7OrdIZ6rTbhT4zwN5AyJhj5aJhc36MEg2ZD5FoBrDoxgF3jzozO8cpBCQoJ65WbUGZZestdrI42Rnv8QVdEvE9Jz-qfghs5RpT5BeRHLuDH2NLyDNypEg34_XaPsTDAkx6DZAl0bUc0tpa0C2xzKBPih_ELq-sP2" />
  </picture>
 </a>

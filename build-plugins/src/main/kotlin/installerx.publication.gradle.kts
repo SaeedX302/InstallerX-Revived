@@ -6,7 +6,7 @@ plugins {
 
 val publicationExt = extensions.create<InstallerxPublicationExtension>("installerxPublication")
 val publicationVersion = providers.gradleProperty("UI_COMPONENTS_VERSION").orElse("0.1.0-SNAPSHOT")
-val projectUrl = "https://github.com/wxxsfxyzm/InstallerX-Revived"
+val projectUrl = "https://github.com/SaeedX302/Sidelo-Installer"
 
 plugins.withId("com.android.library") {
     extensions.configure<LibraryExtension> {

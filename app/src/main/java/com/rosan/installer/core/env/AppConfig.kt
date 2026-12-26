@@ -13,6 +13,11 @@ object AppConfig {
     }
 
     const val OFFICIAL_PACKAGE_NAME = "com.rosan.installer.x.revived"
+    const val SOURCE_REPO_OWNER = "SaeedX302"
+    const val SOURCE_REPO_NAME = "Sidelo-Installer"
+    const val SOURCE_REPO_URL = "https://github.com/$SOURCE_REPO_OWNER/$SOURCE_REPO_NAME"
+    const val SOURCE_RELEASES_URL = "$SOURCE_REPO_URL/releases"
+    const val SOURCE_ISSUES_URL = "$SOURCE_REPO_URL/issues"
     val isDebug: Boolean = BuildConfig.DEBUG
     const val VERSION_NAME: String = BuildConfig.VERSION_NAME
     const val VERSION_CODE: Int = BuildConfig.VERSION_CODE

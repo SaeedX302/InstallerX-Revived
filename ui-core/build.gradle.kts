@@ -4,7 +4,7 @@ plugins {
 }
 
 installerxPublication {
-    description.set("Shared colors, icons, effects, and primitives for InstallerX UI families")
+    description.set("Shared colors, icons, effects, and primitives for Sidelo UI families")
 }
 
 android {

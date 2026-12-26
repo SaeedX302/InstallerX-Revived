@@ -76,7 +76,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "InstallerX-Revived"
+rootProject.name = "Sidelo-Installer"
 include(
     ":app",
     ":app-process",
